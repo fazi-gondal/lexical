@@ -62,8 +62,8 @@
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "typedoc": "^0.28.20",
-    "typescript": "^7.0.2",
-    "webpack": "^5.113.0"
+    "typescript": "^7.1.2",
+    "webpack": "^5.114.4"
   },
   "browserslist": {
     "production": [
